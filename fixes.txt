@@ -1,0 +1,4 @@
+# Correcties voor woorden die Whisper verkeerd verstaat.
+# Per regel: fout => goed
+# Voorbeeld:
+# softly stated => Softly Stated

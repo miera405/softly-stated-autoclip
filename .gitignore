@@ -1,0 +1,6 @@
+fonts/
+*.mp4
+*.mov
+*.wav
+__pycache__/
+.DS_Store
